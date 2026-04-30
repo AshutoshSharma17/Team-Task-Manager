@@ -1,0 +1,102 @@
+[
+  {
+    "name": "app_user",
+    "fields": [
+      {
+        "name": "Name",
+        "type": "text",
+        "description": "User's full name",
+        "options": null
+      },
+      {
+        "name": "Email",
+        "type": "text",
+        "description": "User's email address",
+        "options": null
+      },
+      {
+        "name": "Password",
+        "type": "text",
+        "description": "User's password",
+        "options": null
+      },
+      {
+        "name": "Role",
+        "type": "text",
+        "description": "User's role in the system",
+        "options": [
+          "Admin",
+          "Member"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "app_project",
+    "fields": [
+      {
+        "name": "Name",
+        "type": "text",
+        "description": "Project name",
+        "options": null
+      },
+      {
+        "name": "Description",
+        "type": "text",
+        "description": "Project description",
+        "options": null
+      },
+      {
+        "name": "OwnerId",
+        "type": "text",
+        "description": "User ID of the project creator/admin",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "app_task",
+    "fields": [
+      {
+        "name": "ProjectId",
+        "type": "text",
+        "description": "ID of the project this task belongs to",
+        "options": null
+      },
+      {
+        "name": "Title",
+        "type": "text",
+        "description": "Task title",
+        "options": null
+      },
+      {
+        "name": "Description",
+        "type": "text",
+        "description": "Task description",
+        "options": null
+      },
+      {
+        "name": "AssigneeId",
+        "type": "text",
+        "description": "User ID of the person assigned to this task",
+        "options": null
+      },
+      {
+        "name": "Status",
+        "type": "text",
+        "description": "Current status of the task",
+        "options": [
+          "Todo",
+          "In Progress",
+          "Done"
+        ]
+      },
+      {
+        "name": "DueDate",
+        "type": "datetime",
+        "description": "Task due date",
+        "options": null
+      }
+    ]
+  }
+]

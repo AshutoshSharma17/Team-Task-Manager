@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Team Task Manager</title>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+        @layer theme {
+            :root {
+                --primary: #4F46E5;
+                --primary-hover: #4338CA;
+                --bg-color: #F9FAFB;
+                --sidebar-bg: #FFFFFF;
+                --text-main: #111827;
+                --text-muted: #6B7280;
+                --border-color: #E5E7EB;
+            }
+        }
+        @layer base {
+            body {
+                background-color: var(--bg-color);
+                color: var(--text-main);
+                font-family: 'Inter', sans-serif;
+            }
+        }
+        @layer components {
+            .nav-item {
+                @apply flex items-center space-x-3 px-4 py-2.5 rounded-lg text-[var(--text-muted)] hover:bg-gray-50 hover:text-[var(--text-main)] transition-colors cursor-pointer;
+            }
+            .nav-item.active {
+                @apply bg-indigo-50 text-[var(--primary)];
+            }
+            .card {
+                @apply bg-white border border-[var(--border-color)] rounded-xl shadow-sm p-5;
+            }
+            .btn {
+                @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200 flex items-center space-x-2 text-sm;
+            }
+            .btn-primary {
+                @apply bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-white;
+            }
+            .btn-outline {
+                @apply border border-[var(--border-color)] hover:bg-gray-50 text-[var(--text-main)];
+            }
+            .status-badge {
+                @apply px-2.5 py-0.5 rounded-full text-xs font-medium;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="dashboard-app.js"></script>
+</body>
+</html>
